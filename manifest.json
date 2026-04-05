@@ -1,0 +1,31 @@
+{
+  "manifest_version": 3,
+  "name": "Netflix Vibe Check",
+  "version": "1.1",
+  "description": "AI-powered reviews for Netflix shows.",
+  "permissions": [
+    "activeTab",
+    "storage"
+  ],
+  "host_permissions": [
+    "https://*.netflix.com/*",
+    "https://*.omdbapi.com/*",
+    "https://generativelanguage.googleapis.com/*"
+  ],
+  "content_scripts": [
+    {
+      "matches": ["https://www.netflix.com/*"],
+      "css": ["styles.css"],
+      "js": ["content.js"]
+    }
+  ],
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "vibecheck@yourdomain.com",
+      "strict_min_version": "142.0",
+      "data_collection_permissions": {
+        "required": ["none"]
+      }
+    }
+  }
+}

@@ -1,0 +1,51 @@
+/* styles.css - Forced Floating Sidebar */
+
+#vibe-root {
+    /* FORCE POSITIONING TO THE RIGHT */
+    position: absolute;
+    top: 100px;      /* Below the close button */
+    right: 40px;     /* Stuck to the right edge */
+    width: 300px;    /* Fixed width for readability */
+    z-index: 999999 !important; /* On top of everything */
+    
+    /* VISUAL STYLE */
+    background: rgba(0, 0, 0, 0.95); /* Solid black background */
+    border: 1px solid #333;
+    border-top: 3px solid #E50914; /* Netflix Red */
+    padding: 16px;
+    border-radius: 4px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.8);
+    
+    /* TEXT STYLE */
+    color: #fff;
+    font-family: 'Netflix Sans', Helvetica, Arial, sans-serif;
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+.vibe-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 12px;
+    border-bottom: 1px solid #333;
+    padding-bottom: 8px;
+}
+
+.vibe-title {
+    font-weight: bold;
+    color: #a3a3a3;
+    font-size: 11px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.vibe-score {
+    font-size: 18px;
+    font-weight: bold;
+    color: #46d369; /* Green */
+}
+
+.vibe-body {
+    color: #ddd;
+}
